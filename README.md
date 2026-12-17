@@ -6,7 +6,7 @@
 
 首版包含声明式表格处理规则。第二版支持带说明、程序和虚构测试的扩展，运行时需要工作站上的隔离环境。每个版本按内容计算 SHA-256，公开目录由审核端使用 Ed25519 签名。签名不能证明科研结论准确。请用自己的已知案例复核结果。
 
-- [index.json](index.json) 包含版本、有效期、上架条目、撤销清单和签名。
+- [index-v2.json](index-v2.json) 包含完整目录、有效期、撤销清单和签名。[index.json](index.json) 保留给只支持第一版扩展的工作站。
 - [publisher.pub](publisher.pub) 是目录签名公钥。客户端须通过可信的独立渠道固定公钥。
 - 维护者使用安装有 cryptography 的 Python 执行 `python verify.py` 即可检查签名、条目摘要及有效期。
 

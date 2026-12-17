@@ -15,7 +15,7 @@ def encode(value):
 
 base = Path(__file__).resolve().parent
 pinned = os.environ.get("FIELDMIND_HUB_PUBLIC_KEY") or (base / "publisher.pub").read_text().strip()
-doc = json.loads((base / "index.json").read_text(encoding="utf-8"))
+doc = json.loads((base / "index-v2.json").read_text(encoding="utf-8"))
 catalog = doc["catalog"]
 key = Ed25519PublicKey.from_public_bytes(base64.b64decode(pinned, validate=True))
 key.verify(base64.b64decode(doc["signature"], validate=True), encode(catalog))

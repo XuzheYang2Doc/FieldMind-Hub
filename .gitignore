@@ -3,5 +3,6 @@
 !.gitattributes
 !README.md
 !index.json
+!index-v2.json
 !verify.py
 !publisher.pub
