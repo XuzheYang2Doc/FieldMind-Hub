@@ -1,4 +1,4 @@
-[简体中文](README.md)　/　**English**
+[简体中文](README.md)　/　**English**　·　[Join our QQ group · 2157087385](#suggest-a-feature-on-qq)
 
 ![FieldMind, from a spoken request to a tool others can use](guide-en.svg)
 
@@ -98,13 +98,29 @@ Preview users can export a submission file for maintainer review. A public in-ap
 
 Those are the problems on my list. The slowest part of your day might be something quite different.
 
+## Suggest a feature on QQ
+
+<a href="qq-group.png"><img src="qq-group.png" alt="FieldMind QQ group invitation, group ID 2157087385" width="210" align="right"></a>
+
+Join the **FieldMind QQ group, 2157087385**. Scan the code with QQ or search for the group number. Click the image to open the full-size code.
+
+No GitHub account or formal proposal needed. Tell us what happened in the field. A question like this is a good place to start.
+
+> “We measure five plants per plot. Could the app warn me when I tap Next if I’ve recorded only four?”
+
+Share your column headings, a few invented rows and the result you'd like to see. We'd be happy to build the feature with you and hear how it works on your next field visit.
+
+If you've made a Skill or a plugin, bring it along and find someone to test it. Remove personal details, credentials and unpublished data before sharing screenshots or files.
+
+<br clear="right">
+
 ## Come work with us
 
 **Studying agriculture?** [Tell us what you need](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20). What crop do you work on? How do you score it? Which step takes too long? A couple of invented inputs and the output you want are enough. We'd be happy to help build it. No coding experience needed.
 
 **Studying computer science?** If on-device speech, offline sync, image analysis or plugin security interests you, [let's talk](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BCollaboration%5D%20). Our paper is in progress. We hope to welcome collaborators who contribute substantially to the research, development, validation and writing as co-authors. We'll discuss authorship together based on contributions and the venue's requirements.
 
-The two links above use GitHub Issues, which requires a login. A project member you know can also pass along your request. Please use invented examples in public.
+The links above open GitHub Issues. You're equally welcome to join the conversation on QQ.
 
 Here's hoping we all get to go home a little earlier next rice season.
 
