@@ -2,6 +2,14 @@
 !.gitignore
 !.gitattributes
 !README.md
+!README.en.md
+!CATALOG.md
+!guide.svg
+!guide-en.svg
+!studio.mp4
+!field.mp4
+!studio.gif
+!field.gif
 !index.json
 !index-v2.json
 !verify.py

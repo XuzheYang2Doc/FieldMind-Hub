@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="696" viewBox="0 0 1440 696">
+<title>FieldMind · From a field note to a reusable tool</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fcf5dd"/><stop offset="1" stop-color="#f4c56b"/></linearGradient>
+<path id="stem" d="M0 0Q-6-36-31-48Q-14-45-4-24Q-8-52 3-74Q0-40 3-26Q11-49 28-55Q9-34 5 0Z"/>
+<path id="bird" d="M0 0q10-2 18 7q6-14 20-17q-10 6-18 22Q10 2 0 0"/>
+<clipPath id="frame"><rect width="1440" height="696" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#frame)" font-family="Arial, Microsoft YaHei, sans-serif">
+<path fill="url(#sky)" d="M0 0h1440v530H0z"/>
+<circle cx="1154" cy="191" r="132" fill="#f3a13f"/><circle cx="1154" cy="191" r="110" fill="#ffdd83"/>
+<g fill="#fffbdf"><path d="M839 158q54-6 81-5q40-32 92-4l90 8Z"/><path d="M1200 111l82-5q38-30 78-2l70 6Z"/></g>
+<g fill="#314d39"><use href="#bird" x="989" y="90"/><use href="#bird" transform="translate(1058 61) scale(.6)"/><use href="#bird" transform="translate(951 111) scale(.6)"/></g>
+<path fill="#a4b79a" d="M630 303L903 184L1052 256L1137 226L1211 251L1353 162L1440 197V355H630Z"/>
+<path fill="#759986" d="M595 325Q771 167 952 269Q1088 320 1303 235L1440 211V399H595Z"/>
+<path fill="#356e5b" d="M589 329Q815 255 969 292Q1159 331 1440 247V400H589Z"/>
+<path fill="#e9cd66" d="M603 329Q1200 340 1440 288V550H603Z"/>
+<path fill="#a7b94e" d="M870 365Q1190 345 1440 310V550H562Z"/>
+<path fill="#4b8047" d="M728 526Q865 365 1440 350V550Z"/>
+<path fill="#dcca68" d="M816 513Q992 384 1440 371V550Z"/>
+<path fill="#60934e" d="M948 521Q1167 375 1440 389V550Z"/>
+<path fill="#226148" d="M1032 531Q1226 416 1440 406V542Z"/>
+<path fill="#fce7a8" d="M928 514Q1260 389 1119 357Q1055 336 1294 310Q1104 336 1162 352Q1356 391 1058 514Z"/>
+<path fill="#103e34" d="M0 0H816Q743 90 814 198Q950 401 830 522H0Z"/>
+<g fill="#103e34"><use href="#stem" transform="translate(771 525) scale(0.6)"/><use href="#stem" transform="translate(803 525) scale(0.9074160912402652)"/><use href="#stem" transform="translate(835 525) scale(0.5207822583716823)"/><use href="#stem" transform="translate(867 525) scale(0.31299744847840294)"/><use href="#stem" transform="translate(899 525) scale(0.7531751388529685)"/><use href="#stem" transform="translate(931 525) scale(0.8475310049132819)"/><use href="#stem" transform="translate(963 525) scale(0.38303884684600187)"/><use href="#stem" transform="translate(995 525) scale(0.40837749520651967)"/><use href="#stem" transform="translate(1027 525) scale(0.8663401626055136)"/><use href="#stem" transform="translate(1059 525) scale(0.7229895776704902)"/><use href="#stem" transform="translate(1091 525) scale(0.30196677751733736)"/><use href="#stem" transform="translate(1123 525) scale(0.5538103019975984)"/><use href="#stem" transform="translate(1155 525) scale(0.9099357990442274)"/><use href="#stem" transform="translate(1187 525) scale(0.5663226554185363)"/><use href="#stem" transform="translate(1219 525) scale(0.29874248181940233)"/><use href="#stem" transform="translate(1251 525) scale(0.7113080897468722)"/><use href="#stem" transform="translate(1283 525) scale(1.3725746491117246)"/><use href="#stem" transform="translate(1315 525) scale(0.9184524246079677)"/><use href="#stem" transform="translate(1347 525) scale(0.8742081619722053)"/><use href="#stem" transform="translate(1379 525) scale(1.3397316457655284)"/><use href="#stem" transform="translate(1411 525) scale(1.2640156326972074)"/><use href="#stem" transform="translate(1443 525) scale(0.8180033317316071)"/><use href="#stem" transform="translate(1475 525) scale(1.0086518035349201)"/></g>
+<g transform="translate(1031 282) scale(.9)">
+<path fill="#173e32" d="M-33 72l-28 102h22l35-69 25 77h23L23 67Z"/>
+<path fill="#8d5435" d="M-14-26h42v25L15 9v13h-29Z"/>
+<path fill="#da712d" d="M-15 5Q-43 6-49 37L-66 86l20 6 17-35 1 28 58-2-3-38 29 20 32-37-11-8-24 20-21-25-12-8Z"/>
+<path fill="#123a2f" d="M-26-20Q-22 4-8 7L0-11 21-16 25-32Z"/>
+<path fill="#ebb550" d="M-63-10L-4-65 60-23Z"/><path fill="#9b6228" d="M-63-10Q-8 2 60-23Z"/>
+<path stroke="#fff2b7" stroke-width="2" fill="none" d="M-40-19L-4-65 35-26M-12-21l8-44"/>
+<path fill="#163d32" d="M-53 16Q-20 11-13 31L-28 72-64 60Z"/>
+<path fill="#122722" d="M71-4l22 5-4 32-22-5Z"/><path fill="#f9dfa0" d="M74 0l14 2-3 20-14-2Z"/>
+</g>
+<path fill="#fcf8eb" d="M0 510H1440V696H0Z"/>
+<g transform="translate(80 66)"><path fill="#c9dd89" d="M20 42Q-4 38 0 9Q22 15 20 42M25 36Q22 2 52 0Q51 30 25 36"/><text x="68" y="37" fill="#fff9dc" font-weight="700" font-size="43">FieldMind</text><text x="301" y="35" font-size="20" letter-spacing="5" fill="#aec9b2">/ HUB</text></g>
+<g font-weight="bold" font-size="62" fill="#fcf9e9"><text x="76" y="235">One minute less</text><text x="76" y="329" fill="#ffdb7b">in the field.</text></g>
+<text x="81" y="423" fill="#cae2d2" font-size="26">Built after five rice seasons in the sun.</text>
+<g transform="translate(50 0)"><text y="592" fill="#9a6a22" font-size="23" font-weight="700">01</text><text x="48" y="593" font-weight="700" fill="#133d31" font-size="32">Describe</text><text x="48" y="637" fill="#476659" font-size="22">Use your own words</text><path fill="none" stroke="#9aab8b" stroke-width="3" d="M267 588h39m-12-12 12 12-12 12"/></g><g transform="translate(400 0)"><text y="592" fill="#9a6a22" font-size="23" font-weight="700">02</text><text x="48" y="593" font-weight="700" fill="#133d31" font-size="32">Build</text><text x="48" y="637" fill="#476659" font-size="22">Create a Skill or plugin</text><path fill="none" stroke="#9aab8b" stroke-width="3" d="M267 588h39m-12-12 12 12-12 12"/></g><g transform="translate(750 0)"><text y="592" fill="#9a6a22" font-size="23" font-weight="700">03</text><text x="48" y="593" font-weight="700" fill="#133d31" font-size="32">Test</text><text x="48" y="637" fill="#476659" font-size="22">Check sample results</text><path fill="none" stroke="#9aab8b" stroke-width="3" d="M267 588h39m-12-12 12 12-12 12"/></g><g transform="translate(1100 0)"><text y="592" fill="#9a6a22" font-size="23" font-weight="700">04</text><text x="48" y="593" font-weight="700" fill="#133d31" font-size="32">Share</text><text x="48" y="637" fill="#476659" font-size="22">Review and install</text></g>
+</g></svg>
