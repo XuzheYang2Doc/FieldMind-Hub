@@ -1,5 +1,7 @@
 **简体中文**　/　[English](README.en.md)　·　[进 QQ 群提需求 · 2157087385](#进群聊聊你想要的功能)
 
+**[下载 Android 预览版 R14（APK，1.56 GB）](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/download/v2.0.0-r14-studio-preview/fieldmind-v2.0.0-r14-studio-preview-arm64.apk)**　·　[安装说明与校验值](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/tag/v2.0.0-r14-studio-preview)
+
 ![FieldMind 使用流程，从描述需求、生成工具、试跑核对，到分享复用](guide.svg)
 
 # FieldMind｜一个农学生想带去田里的助手
@@ -16,7 +18,9 @@
 
 [手机实录](#小米-14-上的一次调查)　·　[工作站演示](#自己做一个小工具)　·　[以后的打算](#再往后我想做什么)　·　[告诉我们你需要什么](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5B田间需求%5D%20)
 
-> **目前的开放范围**　这里能看三个实录、浏览[四个社区扩展](index-v2.json)、提需求和报名参与开发。下文介绍的是研究预览版已经能做的事。完整 App 和工作站暂未在这里提供下载。论文投稿后，无论录用与否，我们都会开源相关代码。
+> **第一次使用**　准备一台 Android 8.0 或以上的 ARM64 手机，留出至少 6 GB 空间。下载上方 APK，打开「田间实验采集」，点「创建体验任务」，用 A1 到 A12 练习。升级前先导出记录。R14 已通过构建和签名检查，本轮实机升级测试待完成。
+>
+> 手机可以独立完成下文的田间采集。图像分析、社区安装和自由开发需要配对工作站，工作站目前还在内部试用。这里可以直接浏览[四个社区扩展](index-v2.json)。论文投稿后，无论录用与否，我们都会开源相关代码。
 
 ## 小米 14 上的一次调查
 

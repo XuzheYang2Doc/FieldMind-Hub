@@ -1,5 +1,7 @@
 [简体中文](README.md)　/　**English**　·　[Join our QQ group · 2157087385](#suggest-a-feature-on-qq)
 
+**[Download the R14 Android preview (APK, 1.56 GB)](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/download/v2.0.0-r14-studio-preview/fieldmind-v2.0.0-r14-studio-preview-arm64.apk)** · [Installation and checksum](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/tag/v2.0.0-r14-studio-preview)
+
 ![FieldMind, from a spoken request to a tool others can use](guide-en.svg)
 
 # FieldMind | An assistant for field trials
@@ -16,7 +18,9 @@ FieldMind pairs an Android app with a workstation. The phone keeps plots, measur
 
 [Android recording](#a-visit-to-plot-a1) · [Workstation demos](#make-a-tool-for-your-own-trial) · [What comes next](#what-id-like-to-build-next) · [Request a feature](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20)
 
-> **Available today**　This repository hosts three recordings and [four reviewed extensions](index-v2.json). You can suggest a feature or join development. The examples below describe the research preview. The full app and workstation are not available for public download yet. We will open-source the relevant code after submitting the paper, regardless of the decision.
+> **First run**　Use an ARM64 phone running Android 8.0 or later with at least 6 GB of free space. Install the APK, create a demo task and try plots A1 to A12. Export your records before updating. This build has passed build and signature checks. An on-device upgrade test is pending.
+>
+> Field recording works on the phone alone. Image analysis, Hub installation and tool development require a paired workstation, currently in private preview. Browse [four community extensions](index-v2.json) here. We will open-source the relevant code after submitting the paper, regardless of the decision.
 
 ## A visit to plot A1
 
