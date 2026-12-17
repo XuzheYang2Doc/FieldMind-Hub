@@ -14,6 +14,22 @@ A reminder about one missing photo before you pack up could save you a trip back
 
 [Watch the demos](#two-short-demos) · [Request a feature](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20) · [Join the project](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BCollaboration%5D%20) · [Public catalog](index-v2.json)
 
+## In the field on Android
+
+<a href="https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4"><img src="phone.gif" alt="Recording and retrieving plot A1 on a Xiaomi 14" width="240" align="right"></a>
+
+**Sometimes even a free hand is hard to come by.** Here are three things you can do on a phone before leaving the plot.
+
+1. Record plant height for A1 as 80 cm.
+2. Update the growth stage to booting.
+3. Ask for the records for A1 and check both entries.
+
+[Watch the portrait MP4 · 24 seconds](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4)
+
+Recorded on a Xiaomi 14 with an earlier Android build, using demonstration plots and prerecorded commands with text submission. The clip is edited, sped up and muted. It shows field recording. See the workstation demos below for the newer community features.
+
+<br clear="right">
+
 ## Two short demos
 
 | Build a plugin in your own words | Install a Skill from the community |

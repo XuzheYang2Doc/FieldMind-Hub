@@ -14,6 +14,22 @@
 
 [看演示](#两段实录)　·　[说说你的需求](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5B田间需求%5D%20)　·　[一起开发](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5B一起开发%5D%20)　·　[查看公开目录](index-v2.json)
 
+## 手机端实录
+
+<a href="https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4"><img src="phone.gif" alt="小米14 真机历史实录，记录 A1 株高、生育期并回查" width="240" align="right"></a>
+
+**在田里，腾出一只手都不容易。** 这一段里，拿着手机的同学只做了三件事。
+
+1. 把 A1 的株高记为 80 厘米。
+2. 把 A1 的生育期改为孕穗期。
+3. 临走前，查一遍 A1 的记录。
+
+[观看竖屏 MP4 · 24 秒](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4)
+
+小米 14 安卓客户端历史版本实录，使用演示小区、预录口令和文本提交。片段已剪辑、加速并静音。展示的是手机端田间记录功能。新版社区操作见下方工作站演示。
+
+<br clear="right">
+
 ## 两段实录
 
 | 把一句需求变成插件 | 装一个别人做好的技能 |
