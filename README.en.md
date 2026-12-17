@@ -1,70 +1,111 @@
-[简体中文](README.md)　·　**English**
+[简体中文](README.md)　/　**English**
 
-![FieldMind workflow from describing a need to sharing a tested tool](guide-en.svg)
+![FieldMind, from a spoken request to a tool others can use](guide-en.svg)
 
-# FieldMind · For everyone still out in the field
+# FieldMind | An assistant for field trials
 
-I'm a graduate student in smart agriculture. I've spent five rice seasons working under the sun.
+One hand holds the rice plant upright. The other holds the ruler. Who writes down 80 cm?
 
-A minute feels short at a desk. At noon in a rice paddy, when you have to walk back along the bund, bend down to find the right plot and check a photo you might have missed, a minute can feel very long.
+I'm a graduate student in smart agriculture. I've spent five rice seasons out in the sun. The question I dread most tends to come up hours later, back in the lab. “Did we miss that plot?”
 
-I built FieldMind with one small hope. **I want to save you even one minute in the field.**
+In the field, a missing measurement might take a minute to check. Find the gap that evening while matching photos to a spreadsheet and it can cost another trip. Some growth stages won't wait for you to come back.
 
-A reminder about one missing photo before you pack up could save you a trip back tomorrow. Share that little tool and next season it might save someone else a trip, too.
+That's why I started FieldMind. **I want to save you even one minute in the field.**
 
-[Watch the demos](#two-short-demos) · [Request a feature](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20) · [Join the project](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BCollaboration%5D%20) · [Public catalog](index-v2.json)
+FieldMind pairs an Android app with a workstation. The phone keeps plots, measurements and photos together. Back in the lab, the workstation can process images and analyse observations across visits. This repository is FieldMind Hub, where you can share a tool you've made or tell us what you wish someone would build.
 
-## In the field on Android
+[Android recording](#a-visit-to-plot-a1) · [Workstation demos](#make-a-tool-for-your-own-trial) · [What comes next](#what-id-like-to-build-next) · [Request a feature](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20)
 
-<a href="https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4"><img src="phone.gif" alt="Recording and retrieving plot A1 on a Xiaomi 14" width="240" align="right"></a>
+> **Available today**　This repository hosts three recordings and [four reviewed extensions](index-v2.json). You can suggest a feature or join development. The examples below describe the research preview. The full app and workstation are not available for public download yet. We will open-source the relevant code after submitting the paper, regardless of the decision.
 
-**Sometimes even a free hand is hard to come by.** Here are three things you can do on a phone before leaving the plot.
+## A visit to plot A1
 
-1. Record plant height for A1 as 80 cm.
-2. Update the growth stage to booting.
-3. Ask for the records for A1 and check both entries.
+<a href="https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4"><img src="phone.gif" alt="Recording height and growth stage, then checking plot A1 on Android" width="235" align="right"></a>
 
-[Watch the portrait MP4 · 24 seconds](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4)
+Today's job is to measure plant height, record growth stage and photograph any diseased leaves along the way.
 
-Recorded on a Xiaomi 14 with an earlier Android build, using demonstration plots and prerecorded commands with text submission. The clip is edited, sped up and muted. It shows field recording. See the workstation demos below for the newer community features.
+Before leaving, import your Excel plot map on the phone. Set height in centimetres and use the growth stages your group has agreed on. At A1, you can put the phone to work.
+
+> “Set the plant height of A1 to eighty centimetres.”  
+> “Set the growth stage of A1 to booting.”  
+> “Show me the records for A1.”
+
+Both values come back together. Ask for a photo of A1 and confirm the shot. The original image stays with that plot. You won't need to guess when you took it as you scroll through your camera roll.
+
+The phone handles common recording commands, speech recognition and readback locally. You can keep collecting without a workstation connection and switch to typing when the wind picks up. Check progress at the end of the row while it's still easy to go back.
+
+[Watch the 24-second clip](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/phone.mp4) · Earlier Android build on a Xiaomi 14. Demonstration plots and prerecorded commands with text submission. The clip is edited, sped up and muted.
 
 <br clear="right">
 
-## Two short demos
+## A few familiar field problems
 
-| Build a plugin in your own words | Install a Skill from the community |
+### The labels were switched. What happens to the photos?
+
+Two rows into a survey, you realise someone swapped the labels for A1 and A2. The photos and measurements belong where they were taken. You need to swap the identifiers. A map drawn with the plots in the wrong positions calls for a different correction. Each plot should move with its records.
+
+The app handles these as two separate requests and shows the proposed change before you confirm. If you dictate a wrong value, you can undo the latest assistant edit. An intervening edit stops the undo from overwriting a newer observation.
+
+### How much of this leaf is affected?
+
+Send a selected image to the paired workstation. With the segmentation models configured, you can examine separate leaf and lesion masks, overlay them on the original and calculate the fraction of leaf pixels covered by lesions.
+
+I'd look at the overlay first. Did the mask cut off the tip? Did it pick up part of the leaf behind it? A percentage fits neatly into a spreadsheet. Two months later, when someone asks where it came from, you'll want the picture.
+
+### Both lines finished at 20% disease severity. Did they have the same season?
+
+Here's a small example you can check by hand. Two lines were scored seven days apart.
+
+| Line | Day 0 | Day 7 | Day 14 | Area under the disease progress curve |
+| --- | ---: | ---: | ---: | ---: |
+| A | 2% | 8% | 20% | 133 %·days |
+| B | 2% | 14% | 20% | 175 %·days |
+
+The last scores are identical. The middle visit shows that disease progressed earlier in B. The workstation calculates AUDPC using the actual intervals between visits. We ran these synthetic numbers through the current implementation. Remove the middle score and it reports an incomplete series, leaving the area blank.
+
+### Every week somebody has to clean up the same notes
+
+Your notes say “B03 reshoot the underside”, “A07 lodging”, then “B03 reshoot the underside” again. Before heading home you need a list of places to revisit. You could ask for this.
+
+> Make a reshoot list. Read one note per line, keep lines marked “reshoot”, drop exact duplicates and keep the order I walked the plots.
+
+Here, walking order means input order. Next week you might need to photograph both sides of a leaf. Ask the tool to group requests by plot and keep every distinct view. You can compare the new draft with the original.
+
+## Make a tool for your own trial
+
+| Turn field notes into a reshoot list | Flag unusual growth |
 | --- | --- |
-| [![Create a reshoot checklist](studio.gif)](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/studio.mp4) | [![Install a growth alert](field.gif)](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/field.mp4) |
-| [HD video · 22 seconds](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/studio.mp4) | [HD video · 22 seconds](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/field.mp4) |
-| Pull reshoot requests from field notes, remove duplicates and keep the original order. | One line grew by 25%, another by exactly 20%. Which is flagged by a strict 20% cutoff? |
+| [![Building a reshoot plugin](studio.gif)](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/studio.mp4) | [![Installing a growth alert Skill](field.gif)](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/field.mp4) |
+| [Build a plugin · 22 seconds](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/studio.mp4) | [Install and test a Skill · 22 seconds](https://raw.githubusercontent.com/XuzheYang2Doc/FieldMind-Hub/main/field.mp4) |
 
-These captioned clips show the R14 workstation preview running on synthetic data. Waiting times are condensed. Click a preview to open or download the MP4.
+Both clips show the R14 workstation preview with synthetic data and bilingual captions. Model and compute waits have been condensed.
 
-## Four tools to try
+If you have the preview, open the Hub and search for **生长突变预警**, the growth alert Skill. It sorts measurements by week within each line and compares successive valid heights. Growth from 80 to 100 cm triggers an alert. Growth from 80 to 96 cm is exactly 20% and doesn't. Watch the interval if a week is missing.
 
-| Search for | What it does | What to check |
-| --- | --- | --- |
-| 巡查记录归档 | Groups and deduplicates notes by plot. | Keyword matches also catch negations such as “no lodging”. |
-| 生长突变预警 | Compares successive valid heights for each line, sorted by week. | Skipping missing weeks can lengthen the interval. |
-| 株高质检 | Flags duplicates and missing values. | Check the plot, visit and replicate identifiers. |
-| 穗长统计 | Computes mean and median panicle length. | Keep units consistent. Repeated rows count. |
+The other three tools check duplicate and missing height records, calculate mean and median panicle length, and organise inspection notes by plot. Installing them from the app or workstation requires no GitHub account.
 
-If you have preview access, open FieldMind Hub on your phone or workstation, sync the catalog, try a sample, then confirm installation. No GitHub account is needed to install a tool. You can build tools for tables, text or structured data. The workstation requests permission before sending a development request to Qwen. Running generated programs requires Docker.
+A Skill can carry a field protocol, decisions and instructions for checking the result. A plugin can compute on tables, text or structured data. Choose a local model or approve a request to Qwen. Generated programs run on synthetic examples in a workstation container without network access. Try a few records with known answers before trusting the output.
 
-**The public release currently covers the catalog and demos.** The full client and platform source are still private. Online submissions are pending deployment. Preview users can export a file for maintainer review. Keep personal information, credentials and unpublished data out of public posts.
+Preview users can export a submission file for maintainer review. A public in-app submission service is still in preparation. Keep credentials, personal information and unpublished observations on your own devices.
+
+## What I'd like to build next
+
+**Catch omissions while you're still in the row.** Today you can check progress, look up a plot or run checks on a pasted table. I'd like the app to compare today's survey plan with what you've collected and mark missing photographs, empty fields and suspicious units on the map. If you're in row eight, start with row eight.
+
+**Let a field crew split up for the afternoon.** One person measures height, another takes photos, a third scores disease. Let them work offline on separate phones and bring everything back to one map. When two people change the same value, show both observations so they can decide together.
+
+**Make it easier to hand a trial to the next student.** I'd like a method to travel with its fields, examples, calculation rules and version history. Someone should be able to submit it in the app, get feedback and update it, and another lab should be able to adapt it in a few sentences.
+
+Those are the problems on my list. The slowest part of your day might be something quite different.
 
 ## Come work with us
 
-**Studying agriculture?** You can contribute without writing code. Tell us what you did in the field, which step took too long and what you wanted to see at the end. Two or three invented rows are enough. We'd be happy to help build the tool with you.
+**Studying agriculture?** [Tell us what you need](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20). What crop do you work on? How do you score it? Which step takes too long? A couple of invented inputs and the output you want are enough. We'd be happy to help build it. No coding experience needed.
 
-**Studying computer science?** Help us keep records intact through an afternoon offline, spot a missing plot among thousands of photos, or make a shared plugin safer to run. Start with a question, a test case or a field trial.
+**Studying computer science?** If on-device speech, offline sync, image analysis or plugin security interests you, [let's talk](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BCollaboration%5D%20). Our paper is in progress. We hope to welcome collaborators who contribute substantially to the research, development, validation and writing as co-authors. We'll discuss authorship together based on contributions and the venue's requirements.
 
-Our paper is in progress. We welcome collaborators who want to shape the methods, build and evaluate the platform, and work on the manuscript. We hope to invite those who make substantial research contributions, participate in the paper and take responsibility for the work to join as co-authors. We will discuss authorship together based on contributions and the venue's requirements.
+The two links above use GitHub Issues, which requires a login. A project member you know can also pass along your request. Please use invented examples in public.
 
-**We will open-source the relevant code after we submit the paper, regardless of the decision.**
+Here's hoping we all get to go home a little earlier next rice season.
 
-The request and collaboration links currently use GitHub Issues, which requires a GitHub account. You can also ask a project member you know to pass along a request. Please use synthetic examples in public.
-
----
-
-[Catalog and verification](CATALOG.md) · [简体中文](README.md)
+[Catalog and verification](CATALOG.md)　/　[简体中文](README.md)
