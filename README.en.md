@@ -1,6 +1,6 @@
 [简体中文](README.md)　/　**English**　·　[Join our QQ group · 2157087385](#suggest-a-feature-on-qq)
 
-**[Download the R14 Android preview (APK, 1.56 GB)](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/download/v2.0.0-r14-studio-preview/fieldmind-v2.0.0-r14-studio-preview-arm64.apk)** · [Installation and checksum](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/tag/v2.0.0-r14-studio-preview)
+**[Full Android APK · 1.56 GB](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/download/v2.0.0-r14-studio-preview/fieldmind-v2.0.0-r14-studio-preview-arm64.apk)** · **[Windows workstation · x64 · 117 MB](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/download/v2.0.0-r14-studio-preview/FieldMind-Workstation-R14-Setup-x64.exe)** · [Installation and pairing](#installation-and-first-run) · [R14 preview and checksums](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/tag/v2.0.0-r14-studio-preview)
 
 ![FieldMind, from a spoken request to a tool others can use](guide-en.svg)
 
@@ -18,9 +18,50 @@ FieldMind pairs an Android app with a workstation. The phone keeps plots, measur
 
 [Android recording](#a-visit-to-plot-a1) · [Workstation demos](#make-a-tool-for-your-own-trial) · [What comes next](#what-id-like-to-build-next) · [Request a feature](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20)
 
-> **First run**　Use an ARM64 phone running Android 8.0 or later with at least 6 GB of free space. Install the APK, create a demo task and try plots A1 to A12. Export your records before updating. This build has passed build and signature checks. An on-device upgrade test is pending.
->
-> Field recording works on the phone alone. Image analysis, Hub installation and tool development require a paired workstation, currently in private preview. Browse [four community extensions](index-v2.json) here. We will open-source the relevant code after submitting the paper, regardless of the decision.
+## Installation and first run
+
+**For field recording, the phone is enough.** You can also try a Skill on the computer alone. Pair the two devices to use the Hub from your phone, run plugins or send selected photos for analysis.
+
+### Android
+
+Use an ARM64 phone running Android 8.0 or later with at least 6 GB free. Export and back up records before upgrading. Uninstalling clears local data. Install the full APK above, open **田间实验采集** and create a demo task (创建体验任务). Allow time for the offline models to load. Try recording 80 cm for plot A1, then look up A1 to check both the value and the unit.
+
+### Windows workstation
+
+1. Allow about 1.5 GB of free space on Windows 10 or 11 x64. We recommend .NET Framework 4.8. Download the `.exe` above, choose English or Simplified Chinese and follow the installer. You don't need to install Python or Git.
+2. Open **FieldMind Workstation** from the desktop or Start menu. When it says **Ready**, click **Community** to open the local page in your browser. Keep the workstation window open. Some Hub controls are in Chinese.
+3. Choose **创建项目** (Create project). The default project name is fine. Click **同步社区** (Sync) while online. Under **发现** (Discover), find **株高质检** (Height checks) and click **试跑样例** (Try sample). To install it, click **安装** or paste `安装社区里的株高质检技能` into the prompt, click **生成预览** (Preview) and confirm.
+4. Click **填入虚构样例** (Load sample) near the bottom of the page. Go to **我的扩展** (My extensions) and click **运行** (Run). The sample lists A1 twice in the first round and leaves the height for A2 blank. Check whether the tool spotted both issues before trying your own table.
+
+<details>
+<summary>Verify the installer and back up a project</summary>
+
+This preview has no Windows publisher signature. Keep system protections enabled. Open PowerShell in your download folder, run `Get-FileHash .\FieldMind-Workstation-R14-Setup-x64.exe -Algorithm SHA256` and compare the result with the [Windows checksum](https://github.com/XuzheYang2Doc/FieldMind-Hub/releases/download/v2.0.0-r14-studio-preview/FieldMind-Workstation-R14-Setup-x64.exe.sha256.txt). If they differ, do not run the installer. The separate `SHA256SUMS.txt` covers Android.
+
+Click **Data folder** to find your files. Close the workstation before copying the entire `%LOCALAPPDATA%\FieldMind\Workstation` folder to a secure location. It also contains pairing details and private settings. Uninstalling the workstation leaves this folder in place.
+
+</details>
+
+### Connect a phone
+
+1. Use the same trusted local network. On the computer, choose **Phone pairing → Enable LAN**. Allow firewall access only on private networks. If several addresses appear, choose the one on your phone's network.
+2. On the phone, open **Settings → Computer connection** (我的 → 电脑连接). Enter the full HTTPS address including port `8766`, check and enter the SHA-256 certificate fingerprint, then enter the single-use code and tap **Verify and pair**. The code expires after ten minutes. Click **New code** on the computer if needed.
+3. Open **Settings → Hub and plugins** (我的 → 社区与插件库). Create or select a workstation project you can access, then tap **同步社区**. Once Docker is ready on the computer, try **试用** on **巡查记录归档** to see how it groups inspection notes by plot.
+
+The workstation starts in local-only mode. Enable LAN again after each restart. Pairing persists. Changing workstations replaces the phone's credentials and may require renewed access to previous projects. Pairing does not merge phone records with desktop projects.
+
+On one Xiaomi 14 we upgraded from R9 to R14, paired with a fresh Windows installation, synced [four community extensions](index-v2.json) and passed the inspection notes sample tests. Before heading out, try recording, looking up and exporting a few observations on your own device.
+
+<details>
+<summary>When do I need Docker, Qwen or a GPU?</summary>
+
+- The height check above needs no language model. To run the inspection notes plugin, the growth alert Skill or a generated program, start Docker Desktop with Linux containers. Click **Tool development → Prepare Docker**. The first image download needs internet access.
+- To write a new program in natural language, configure a local model service or choose **自由开发 · 阿里云千问** in the Hub. If prompted for access, copy the displayed project ID into the workstation's **Tool development** tab. Enter your own Qwen API key and model name, click **Apply settings** and refresh the page. Windows encrypts the key locally. Project access lasts for this session. Review each request before sending it. Cloud use may incur charges.
+- The Windows installer excludes Docker, language models and SAM 2 weights. Image segmentation requires a separate model and compatible computing environment.
+
+</details>
+
+We're distributing installable previews here. We'll open-source the relevant code after submitting the paper, regardless of the decision.
 
 ## A visit to plot A1
 
@@ -84,7 +125,7 @@ Here, walking order means input order. Next week you might need to photograph bo
 
 Both clips show the R14 workstation preview with synthetic data and bilingual captions. Model and compute waits have been condensed.
 
-If you have the preview, open the Hub and search for **生长突变预警**, the growth alert Skill. It sorts measurements by week within each line and compares successive valid heights. Growth from 80 to 100 cm triggers an alert. Growth from 80 to 96 cm is exactly 20% and doesn't. Watch the interval if a week is missing.
+With Docker ready, open the Hub and search for **生长突变预警**, the growth alert Skill. It sorts measurements by week within each line and compares successive valid heights. Growth from 80 to 100 cm triggers an alert. Growth from 80 to 96 cm is exactly 20% and doesn't. Watch the interval if a week is missing.
 
 The other three tools check duplicate and missing height records, calculate mean and median panicle length, and organise inspection notes by plot. Installing them from the app or workstation requires no GitHub account.
 
