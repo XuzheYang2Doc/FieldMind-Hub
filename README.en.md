@@ -182,9 +182,11 @@ Open the new plot’s sowing record, check the lot and follow it to the plot whe
 
 ## Q&A
 
-**Q　Will there be an iPhone app?**
+**Q1　Will there be an iPhone app?**
 
-**A**　One slip in a rice paddy and you’ve just planted an iPhone. Would you risk it? Pick up a used Android on Zhuanzhuan instead. (Zhuanzhuan, pay up!!!)
+**A1**　One slip in a rice paddy and you’ve just planted an iPhone. Would you risk it? Pick up a used Android on Zhuanzhuan instead. (Zhuanzhuan, pay up!!!)
+
+**A1'**　No plans for now. An Apple developer account costs money… (Maybe once Zhuanzhuan pays up.)
 
 ## From One Seed Packet to the Next Season
 
