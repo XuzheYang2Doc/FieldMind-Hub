@@ -12,6 +12,8 @@ Last season’s seed is growing in a different field. Which plot did it come fro
 
 FieldMind links observations, photographs, samples and seed lots to field plots. For a solo survey, load an Excel plot map on an Android phone and collect data offline. For a team trial, schedule visits and assign plots on the Windows workstation. Back in the lab, check each observer’s readings and original photos.
 
+We’re writing the FieldMind paper. **Once we submit it, we’ll publish the complete FieldMind source code, regardless of the publication decision.** [How agriculture and computer science students can get involved](#participate)
+
 [Plot map](#field) · [Natural Language Interaction](#voice) · [Intelligent Workflows](#workflow) · [Imaging](#rice) · [Samples](#samples) · [Statistics](#analysis) · [Seed lots](#seed)
 
 <a id="field"></a>
@@ -191,6 +193,17 @@ Open the new plot’s sowing record, check the lot and follow it to the plot whe
 ## From One Seed Packet to the Next Season
 
 ![Film cover for From One Seed Packet to the Next Season](images/en-film.png)
+
+<a id="participate"></a>
+## Join the field research
+
+**Studying agriculture?** Start with your field sheet. Say you measure five rice plants per plot. How do you distinguish a plot with only four plants from one where you missed a measurement? [Tell us how you run the survey and where you get stuck](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BField%20request%5D%20). Column headings, two invented rows and the result you want are enough. No coding experience needed.
+
+**Studying computer science (CS)?** You might want to test speech recognition in windy fields, resolve conflicts when several people record observations offline, or study how lighting affects leaf segmentation. [Share a research idea](https://github.com/XuzheYang2Doc/FieldMind-Hub/issues/new?title=%5BResearch%20collaboration%5D%20). We can design experiments, evaluate methods, analyze results and write the paper together.
+
+Students from any discipline who contribute to the research and writing are welcome to discuss co-authorship. We’ll agree on authorship together based on actual contributions and the publication’s requirements.
+
+The links above open GitHub Issues. You can also [join us on QQ](#qq). Please use invented data in examples and keep unpublished records and original photos private.
 
 <a id="qq"></a>
 
